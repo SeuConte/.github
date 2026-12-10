@@ -1,10 +1,7 @@
 ## Tarefa do board
 
-<!-- Uma linha com a issue do tracker que este PR move no board. Exemplo:
-
-Tarefa: SeuConte/seu-conte-produto#42
-
-Escreva a linha fora deste comentário, com o número da sua tarefa.
+<!-- Uma linha, fora deste comentário, com a issue do tracker que este PR move no board:
+a palavra Tarefa, dois-pontos e SeuConte/seu-conte-produto#N, com o número da sua tarefa no lugar do N.
 Se a branch começa com o número da issue (ex.: feat/42-tela-de-login para a tarefa #42), a automação escreve a linha sozinha.
 PR que não é de nenhuma tarefa (dependência, chore) leva o label sem-tarefa.
 Nunca use Closes ou Fixes: quem fecha a issue é a automação, na release. -->
